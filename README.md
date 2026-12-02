@@ -17,6 +17,14 @@ It indexes every filename on your fixed NTFS volumes, keeps the index in sync as
 - **Always current.** Follows the NTFS change journal, sizes it to the volume, and picks up disks attached later.
 - **Honest about its state.** Each volume reports whether it is in sync, indexing, rescanning or offline; results are flagged incomplete until every volume is indexed.
 
+## Argus UI rewrite (q2333gh)
+
+Desktop UI SoT moved to the **Argus / GPUI** rewrite of goz-gui:
+
+- https://github.com/q2333gh/goz-gui (branch `cursor/argus-rewrite-e967`)
+
+Upstream Win32 Everything-style GUI remains archived in that fork under `legacy/`.
+
 ## Desktop app
 
 **[goz-gui](https://github.com/mustafaahci/goz-gui)** is the desktop app for goz, with Everything 1.5's window, menus and keys: results as you type, tabs, sidebars, a preview pane and thumbnails.
